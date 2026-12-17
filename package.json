@@ -1,5 +1,5 @@
 {
-  "name": "agent-atelier",
+  "name": "atelier-magpie",
   "version": "0.1.0",
   "description": "Atelier agent plugin for magpie: route atelier through magpie's gateway",
   "type": "module",
@@ -22,10 +22,10 @@
   "homepage": "https://github.com/atelier-cj/atelier",
   "repository": {
     "type": "git",
-    "url": "https://github.com/atelier-cj/agent-atelier.git"
+    "url": "https://github.com/atelier-cj/atelier-magpie.git"
   },
   "bugs": {
-    "url": "https://github.com/atelier-cj/agent-atelier/issues"
+    "url": "https://github.com/atelier-cj/atelier-magpie/issues"
   },
   "scripts": {
     "test": "node --test"

@@ -1,4 +1,4 @@
-# agent-atelier
+# atelier-magpie
 
 让 [magpie](https://usemagpie.ai/) 的 **Agent 页**认出 [atelier](https://github.com/atelier-cj/atelier)：
 在 magpie 里给 atelier 选一个模型，atelier 的请求就经 magpie 网关发出，用量、账号轮换、
@@ -21,9 +21,9 @@
 命令行（等价）：
 
 ```sh
-magpie plugin add ./agent-atelier
+magpie plugin add ./atelier-magpie
 # 或从 GitHub
-magpie plugin add atelier-cj/agent-atelier
+magpie plugin add atelier-cj/atelier-magpie
 ```
 
 ## 使用
@@ -68,9 +68,9 @@ MIT
 
 ## 被发现/上架
 
-- 发布到 npm（包名 `agent-atelier`）并在 GitHub 仓库打上 `magpie-plugin` topic 后，会出现在
+- 发布到 npm（包名 `atelier-magpie`）并在 GitHub 仓库打上 `magpie-plugin` topic 后，会出现在
   magpie 的「插件 → 发现 → 非官方插件 · GitHub」卡片里（节点由仓库内容安装）。
-- 插件详情/分享链接：`https://usemagpie.ai/p/agent-atelier`（发布 npm 之后可用）、
-  `magpie://plugin?name=agent-atelier`。
+- 插件详情/分享链接：`https://usemagpie.ai/p/atelier-magpie`（发布 npm 之后可用）、
+  `magpie://plugin?name=atelier-magpie`。
 - 想进「插件 → 发现 → Agent」分组需要把包放进 magpie-community/plugins
   （包名 `@magpie-community/agent-atelier`，registry.json 里 `"kind": "agent"`、`"community": true`）。
