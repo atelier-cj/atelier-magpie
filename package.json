@@ -1,0 +1,42 @@
+{
+  "name": "agent-atelier",
+  "version": "0.1.0",
+  "description": "Atelier agent plugin for magpie: route atelier through magpie's gateway",
+  "type": "module",
+  "files": [
+    "agent.js",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "plugin",
+    "magpie",
+    "magpie-plugin",
+    "atelier",
+    "agent"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/atelier-cj/atelier",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/atelier-cj/agent-atelier.git"
+  },
+  "bugs": {
+    "url": "https://github.com/atelier-cj/agent-atelier/issues"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "magpie": {
+    "agent": "./agent.js",
+    "name": "Atelier",
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgZmlsbD0ibm9uZSI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSI4IiB5MT0iOCIgeDI9IjU2IiB5Mj0iNTYiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agc3RvcC1jb2xvcj0iIzIyZTZmZiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjAuNTUiIHN0b3AtY29sb3I9IiM4YjZiZmYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmYyZTg4Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxNCIgZmlsbD0iIzA0MDUwYSIvPgogIDxjaXJjbGUgY3g9IjMyIiBjeT0iMzIiIHI9IjI0IiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iMi41IiBvcGFjaXR5PSIwLjkiLz4KICA8cGF0aCBkPSJNMzIgMTYgTDQ2IDQyIEgxOCBaIiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iMi42IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPHBhdGggZD0iTTMyIDI3IEwzOCAzOCBIMjYgWiIgZmlsbD0idXJsKCNnKSIgb3BhY2l0eT0iMC45NSIvPgo8L3N2Zz4K",
+    "summary": {
+      "en": "The embeddable Agent harness in Cangjie: TUI, one-shot runs, ACP and A2A.",
+      "zh": "纯仓颉编写的可嵌入 Agent Harness：TUI、单次运行、ACP/A2A、MCP 工具。"
+    }
+  }
+}
