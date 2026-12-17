@@ -9,7 +9,8 @@
 ## 要求
 
 - 装有 [magpie 桌面版](https://usemagpie.ai/)（本机版有 Agent 页；Docker 网关模式没有）。
-- 已安装 `atelier` CLI 并在 `PATH` 上，版本包含全局 `--model` 选项（2026-12-17 之后的构建）。
+- 已安装 `atelier` CLI 并在 `PATH` 上，版本包含全局 `--model` 选项（`0.1.24` 及之后的发布；
+  更早的版本没有这个选项，启动会把它当未知子命令）。
 - `~/.atelier.toml` 里有一个可用的 `[[agent]]`（工具、提示词等按你自己的配置来）；
   magpie 启动时用 `--model` 覆盖模型与 provider，所以你原来配的模型/provider 不会被使用。
 
